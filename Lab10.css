@@ -1,0 +1,28 @@
+body {
+font-family: Arial;
+background-color: #98dcd6;
+padding: 20px;
+}
+.container {
+width: 600px;
+margin: auto;
+}
+h1 {
+text-align: center;
+}
+.box {
+background-color: white;
+border: 1px solid black;
+padding: 15px;
+margin: 15px 0;
+}
+button {
+padding: 8px 15px;
+background-color: rgb(176, 161, 225);
+color: white;
+border: none;
+}
+p {
+padding: 10px;
+background-color: #d3b9b9;
+}
