@@ -1,0 +1,112 @@
+<html>
+<head>
+<style>
+    body {
+         text-align: center; 
+         font-family: Arial; 
+         background: rgb(222, 195, 237); }
+
+    .calculator{
+        width:600px;
+        margin: 50px auto;
+        padding: 30px;
+        border:3px solid black;
+        border-radius: 15px;
+        background-color: rgb(184, 251, 214);    }
+
+    h1{
+        margin-bottom: 30px;
+    }
+    .inputs{
+        display:flex;
+        justify-content: center;
+        gap:20px;
+    }
+    input {
+         padding: 12px; 
+         width: 220px;
+         font-size: 22px;
+         }
+    .buttons{
+        margin: 25px auto;
+        display: grid;
+        grid-template-columns: repeat(2,150px);
+        width: 320px;
+        gap: 12px;
+        justify-content: center;
+    }
+    h2{
+        margin-top: 30px;
+    }
+    button { 
+        background: moccasin;
+        color: navy; 
+        border: none;
+        font-size: 20px;
+        width: 150px;
+        height: 50px;
+        padding: 10px;
+        border-radius: 10px;
+        border: 2px solid #d6b875;
+        cursor: pointer; 
+        }
+    button:hover{
+        background-color: rgb(213, 213, 128);
+    }
+    #result{
+        border: 1px solid gray;
+        background-color: rgb(134, 203, 229);
+        width: 250px;
+        min-height: 30px;
+        margin: 10px auto;
+        padding: 10px;
+        border-radius: 5px;
+        font-size: 25px;
+
+    }
+</style>
+</head>
+<body>
+    <div class="calculator">
+<h1>Simple Calculator</h1>
+<div class="inputs">
+<input id="a" type="number" placeholder="First number">
+<input id="b" type="number" placeholder="Second number">
+</div>
+<br>
+<div class="buttons">
+<button onclick="cal('+')">Sum</button>
+<button onclick="cal('-')">Difference</button>
+<button onclick="cal('*')">Product</button>
+<button onclick="cal('/')">Quotient</button>
+<button onclick="cal('%')">Remainder</button>
+<button onclick="cal('**')">Power</button>
+<button onclick="cal('sqrt')">Square Root</button>
+<button onclick="cal('square')">Square</button>
+</div>
+<br>
+<p id="result">Result:</p>
+
+
+<script>
+function cal(op) {
+ var a = +document.getElementById("a").value;
+ var b = +document.getElementById("b").value;
+ var r;
+ switch(op) {
+ case '+': r = a + b; break;
+ case '-': r = a - b; break;
+ case '*': r = a * b; break;
+ case '/': r = b == 0 ? "Cannot divide by zero" : a / b; break;
+ case '%': r = b == 0 ? "Cannot divide by zero" : a % b; break;
+ case '**': r = a ** b; break;
+ case 'sqrt': r = a < 0 ? "Invalid input" : Math.sqrt(a); break;
+ case 'square': r = a * a; break;
+ }
+ document.getElementById("result").innerHTML = "Result: " + r;
+}
+</script>
+
+
+</body>
+</html>
