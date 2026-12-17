@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration | EduRegister</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style2.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script2.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">E</span> EduRegister</a>
+    <span class="top-note">STUDENT ENROLLMENT PORTAL</span>
+  </header>
+
+  <main class="page-wrap">
+    <section class="intro">
+      <div class="eyebrow"><span></span> YOUR NEXT CHAPTER STARTS HERE</div>
+      <h1>Make your future<br><span>happen.</span></h1>
+      <p>Complete the form below to begin your student registration. It only takes a few minutes.</p>
+      <div class="intro-points">
+        <div><span class="check">✓</span> Simple online registration</div>
+        <div><span class="check">✓</span> Quick submission confirmation</div>
+        <div><span class="check">✓</span> Secure form validation</div>
+      </div>
+      <div class="decor-card">
+        <div class="decor-icon">✦</div>
+        <div><strong>One step closer</strong><small>to your goals and ambitions.</small></div>
+      </div>
+    </section>
+
+    <section class="form-card">
+      <div class="form-heading">
+        <div>
+          <div class="form-kicker">APPLICATION FORM</div>
+          <h2>Student registration</h2>
+          <p>Please provide your details accurately.</p>
+        </div>
+        <div class="step-badge">01 <span>/ 01</span></div>
+      </div>
+
+      <form id="registrationForm" novalidate>
+        <div class="section-label"><span>01</span> PERSONAL INFORMATION</div>
+        <div class="form-grid">
+          <div class="field full">
+            <label for="fullName">Full name <b>*</b></label>
+            <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" autocomplete="name" required>
+            <small class="error" id="fullNameError"></small>
+          </div>
+          <div class="field">
+            <label for="email">Email address <b>*</b></label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+            <small class="error" id="emailError"></small>
+          </div>
+          <div class="field">
+            <label for="phone">Phone number <b>*</b></label>
+            <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" maxlength="10" autocomplete="tel" required>
+            <small class="error" id="phoneError"></small>
+          </div>
+          <div class="field">
+            <label for="dob">Date of birth <b>*</b></label>
+            <input type="date" id="dob" name="dob" required>
+            <small class="error" id="dobError"></small>
+          </div>
+          <div class="field">
+            <label for="gender">Gender <b>*</b></label>
+            <select id="gender" name="gender" required>
+              <option value="">Select gender</option>
+              <option>Male</option>
+              <option>Female</option>
+              <option>Prefer not to say</option>
+            </select>
+            <small class="error" id="genderError"></small>
+          </div>
+        </div>
+
+        <div class="section-label section-gap"><span>02</span> ACADEMIC DETAILS</div>
+        <div class="form-grid">
+          <div class="field full">
+            <label for="course">Course applying for <b>*</b></label>
+            <select id="course" name="course" required>
+              <option value="">Choose your course</option>
+              <option>Computer Science and Engineering</option>
+              <option>Information Science and Engineering</option>
+              <option>Electronics and Communication Engineering</option>
+              <option>Mechanical Engineering</option>
+              <option>Civil Engineering</option>
+              <option>Business Administration</option>
+              <option>Other</option>
+            </select>
+            <small class="error" id="courseError"></small>
+          </div>
+          <div class="field full">
+            <label for="address">Residential address <b>*</b></label>
+            <textarea id="address" name="address" rows="3" placeholder="Enter your complete address" required></textarea>
+            <small class="error" id="addressError"></small>
+          </div>
+        </div>
+
+        <label class="terms">
+          <input type="checkbox" id="terms" name="terms" value="yes">
+          <span>I confirm that the information provided above is accurate.</span>
+        </label>
+        <small class="error terms-error" id="termsError"></small>
+
+        <button class="submit-btn" id="submitBtn" type="submit">
+          <span>Submit registration</span><span class="arrow">→</span>
+        </button>
+        <p class="form-footnote"><span class="lock">▣</span> Your details are processed securely for this demonstration.</p>
+      </form>
+
+      <div id="result" class="result" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer>© 2026 EduRegister <span>•</span> Student Registration Portal</footer>
+</body>
+</html>
