@@ -1,78 +1,79 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MOHAMMED ZAHID</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A clean personal portfolio with resume and bio-data pages.">
+  <title>Alex Morgan | Personal Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-   <center><h1>MOHAMMED ZAHID</h1></center>
-   <center><h2>Full Stack Developer</h2></center>
-   <p>Phone :<a href="9902526380" >+9902526380</a><span style="margin-left: 2em;">E-mail :<a href=" mdzahid456@gmail.com">mdzahid456@gmail.com</a><span style="margin-left: 2em;">Linkedin :<a href=" https://linkedin.com"> https://linkedin.com</a></span></p>
-   <hr><table>
-    <h2>Professional Summary</h2>
-    <p>Versatile Full Stack Developer with 3 years of hands-on experience building dynamic web solutions utilizing Python, Django/Flask, and modern JavaScript frameworks. Adept at cross-functional collaboration to deliver clean, maintainable code. Reduced production bug rates by 20% through rigorous testing and automated CI/CD pipelines.</b></p>
-    <hr><h2>Education</h2>
-    <em>
-        <strong>B.E in Computer Science & Engineering 2019-2023<br>BANGALORE INSTITUTE OF TECHNOLOGY</strong><br>BENGALURU,KARNATAKA</em><br>
-    <hr>
-       <!-- WORK EXPERIENCE -->
-    <section>
-        <h2> Work Experience</h2>
-        <div>
-            <strong>Full Stack Developer</strong> | TechCorp | 2023 - Present
-            <ul>
-                <li>Built React/Node.js web apps, improving server response times by 28%.</li>
-                <li>Optimized MongoDB queries, reducing latency for 50k+ daily users.</li>
-            </ul>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html"><span class="brand-mark">A</span> Alex Morgan</a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a class="active" href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+        <a class="nav-cta" href="resume.html#contact">Get in touch <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> PERSONAL WEBSITE · 2026</p>
+        <h1>Ideas become<br><em>impact</em> when we<br>build with purpose.</h1>
+        <p class="hero-text">Hello! I’m Alex Morgan, an aspiring web developer who enjoys turning thoughtful ideas into useful, accessible digital experiences.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="resume.html">Explore my resume <span>↗</span></a>
+          <a class="text-link" href="biodata.html">View bio-data <span>→</span></a>
         </div>
-        <div>
-            <strong>Junior Web Developer</strong> | InnoTech Labs | 2021 - 2022
-            <ul>
-                <li>Developed interactive frontend UI using modern JavaScript (ES6+).</li>
-            </ul>
+        <div class="hero-meta">
+          <span><i class="status-dot"></i> Open to opportunities</span>
+          <span>Based in Bengaluru, India</span>
         </div>
-    </section>
-    <hr>
-    <!-- SKILLS -->
-    <section>
-        <h2>Skills</h2>
-        <ul>
-            <li><strong>Languages:</strong> JavaScript (ES6+), TypeScript, HTML5, CSS3, SQL</li>
-            <li><strong>Frameworks:</strong> React, Next.js, Node.js, Express</li>
-            <li><strong>Databases/Cloud:</strong> MongoDB, PostgreSQL, AWS (S3, EC2)</li>
-            <li><strong>Tools:</strong> Git, Docker, REST APIs, Jest</li>
-        </ul>
-    </section>
-    <hr>
-    <!-- PROJECTS -->
-    <section>
-        <h2>Projects</h2>
-        <div>
-            <strong>E-Commerce Platform</strong> (React, Node.js, MongoDB, Docker)
-            <ul>
-                <li>Architected full-stack store with Stripe payment integration and user auth.</li>
-            </ul>
+      </div>
+      <div class="hero-art">
+        <div class="art-card">
+          <div class="art-top"><span>PROFILE / 01</span><span>✳</span></div>
+          <div class="portrait-placeholder"><span>AM</span></div>
+          <div class="art-bottom"><div><strong>Alex Morgan</strong><small>Developer · Learner · Creator</small></div><span class="round-arrow">↗</span></div>
         </div>
-        <div>
-            <strong>Real-Time Chat App</strong> (JavaScript, Socket.io, Express)
-            <ul>
-                <li>Built real-time messaging rooms using WebSockets for 100+ active users.</li>
-            </ul>
-        </div>
+        <div class="floating-note"><span class="note-icon">✦</span><div><strong>Curious by nature.</strong><small>Always learning something new.</small></div></div>
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+      </div>
     </section>
-    <hr>
-    <!-- ACHIEVEMENTS -->
-    <section>
-        <h2>Achievements</h2>
-        <ul>
-            <li>"Developer of the Quarter" award for early delivery of cloud migration project.</li>
-            <li>Top 5% out of 3,500 participants in National Coding Hackathon 2022.</li>
-            <li>Solved 400+ algorithmic problems on LeetCode.</li>
-        </ul>
+
+    <section class="intro-band">
+      <div class="container intro-grid">
+        <p class="eyebrow">A LITTLE INTRODUCTION</p>
+        <p class="intro-statement">I believe good work sits at the intersection of <span>curiosity, clarity,</span> and consistent effort.</p>
+        <p class="intro-detail">I’m currently developing my skills in programming, web technologies, and problem solving. This website brings together my professional resume and personal bio-data in one place.</p>
+      </div>
     </section>
-</table>
-    
+
+    <section class="pages-section container">
+      <div class="section-heading"><div><p class="eyebrow">EXPLORE</p><h2>Get to know me.</h2></div><p>Two pages. One complete picture.</p></div>
+      <div class="page-cards">
+        <a class="page-card resume-card" href="resume.html">
+          <div class="card-index">01 / PROFESSIONAL</div><div class="card-icon">↗</div>
+          <div><h3>Resume</h3><p>Education, skills, projects, experience, and career interests.</p><span class="card-link">View resume <b>→</b></span></div>
+        </a>
+        <a class="page-card bio-card" href="biodata.html">
+          <div class="card-index">02 / PERSONAL</div><div class="card-icon">✳</div>
+          <div><h3>Bio-data</h3><p>A concise overview of personal details, interests, and background.</p><span class="card-link">View bio-data <b>→</b></span></div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="index.html"><span class="brand-mark">A</span> Alex Morgan</a><p>Designed with care · <span id="year"></span></p><a href="#top" class="back-top">Back to top ↑</a></div></footer>
 </body>
 </html>
